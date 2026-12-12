@@ -13038,7 +13038,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "8d7f2dc4826d74ab7b83a19a44e458311a006055d278a716293073c4aee96b80",
+    "textChars": 28231,
+    "extractionPages": 11,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "8d7f2dc4826d74ab7b83a19a44e458311a006055d278a716293073c4aee96b80",
+    "extractionError": null
   },
   {
     "id": 533,
@@ -13058,7 +13065,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "02e06cf63809e557eeb2b93072f5ab415f578e01d62d5b0d8d38d4fb88db4bc1",
+    "textChars": 5382,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "02e06cf63809e557eeb2b93072f5ab415f578e01d62d5b0d8d38d4fb88db4bc1",
+    "extractionError": null
   },
   {
     "id": 534,
@@ -13078,7 +13092,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "392953c63f37a220c87ec96d251bca3f708bccf35588dbbeb6c3e85a83dcfc93",
+    "textChars": 15148,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "392953c63f37a220c87ec96d251bca3f708bccf35588dbbeb6c3e85a83dcfc93",
+    "extractionError": null
   },
   {
     "id": 535,
@@ -13098,7 +13119,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "c811e22e4fe1a2abc55570a6199b6c2eb0349e2f29323457c3ca9f58b21a66fb",
+    "textChars": 5889,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "c811e22e4fe1a2abc55570a6199b6c2eb0349e2f29323457c3ca9f58b21a66fb",
+    "extractionError": null
   },
   {
     "id": 536,
@@ -13118,7 +13146,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "588f60dbb0cda122196a30e8fb9e52bfd4b1e77ef038d75042ee5e38df0e4656",
+    "textChars": 6019,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "588f60dbb0cda122196a30e8fb9e52bfd4b1e77ef038d75042ee5e38df0e4656",
+    "extractionError": null
   },
   {
     "id": 537,
@@ -13138,7 +13173,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "0e0f19177915bde0d6bd71630fe413a5457bdfc735c3642183e3967c61aa600f",
+    "textChars": 49321,
+    "extractionPages": 19,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "0e0f19177915bde0d6bd71630fe413a5457bdfc735c3642183e3967c61aa600f",
+    "extractionError": null
   },
   {
     "id": 538,
@@ -13158,7 +13200,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "6d97a1f5dcc182eab126e32f022bc49ac77b33c74f716ee04d33e2def9677ede",
+    "textChars": 16588,
+    "extractionPages": 9,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "6d97a1f5dcc182eab126e32f022bc49ac77b33c74f716ee04d33e2def9677ede",
+    "extractionError": null
   },
   {
     "id": 539,
@@ -13178,7 +13227,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "2513f749fba8ed9d4110e16f60f1d44e9135e62207a606a6339799192362b382",
+    "textChars": 10900,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "2513f749fba8ed9d4110e16f60f1d44e9135e62207a606a6339799192362b382",
+    "extractionError": null
   },
   {
     "id": 540,
@@ -13198,7 +13254,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "1cc91540e551bbe59900317a48457b80911869bee39abcefad45d92d01a8ac3c",
+    "textChars": 42766,
+    "extractionPages": 17,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "1cc91540e551bbe59900317a48457b80911869bee39abcefad45d92d01a8ac3c",
+    "extractionError": null
   },
   {
     "id": 541,
@@ -13218,7 +13281,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "5fbe4d7d9b71cc847cfcc916b7bf95fed6c27880379917c60ed530713d239dce",
+    "textChars": 16081,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "5fbe4d7d9b71cc847cfcc916b7bf95fed6c27880379917c60ed530713d239dce",
+    "extractionError": null
   },
   {
     "id": 542,
@@ -13298,7 +13368,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "f910ee9ef3a49215f30b03cf3b0947ac293f6775e1b4930b237f36383d47aeb7",
+    "textChars": 415480,
+    "extractionPages": 325,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "f910ee9ef3a49215f30b03cf3b0947ac293f6775e1b4930b237f36383d47aeb7",
+    "extractionError": null
   },
   {
     "id": 546,
@@ -13318,7 +13395,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "25347be573c26bce89d41140bb4b03a7ac5a3972b5097bd1f96ab50688e8b6c6",
+    "textChars": 15956,
+    "extractionPages": 7,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "25347be573c26bce89d41140bb4b03a7ac5a3972b5097bd1f96ab50688e8b6c6",
+    "extractionError": null
   },
   {
     "id": 547,
@@ -13338,7 +13422,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "0a8abba4c15346fbdcd79b1a0ca8077b3d1bf79f189b0626499a5697fc524bfd",
+    "textChars": 20773,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "0a8abba4c15346fbdcd79b1a0ca8077b3d1bf79f189b0626499a5697fc524bfd",
+    "extractionError": null
   },
   {
     "id": 548,
@@ -13358,7 +13449,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "2aec9f780c7990fd0cab4aa082b7fa50405b536858f4fe88c81dd28239c612f0",
+    "textChars": 14255,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "2aec9f780c7990fd0cab4aa082b7fa50405b536858f4fe88c81dd28239c612f0",
+    "extractionError": null
   },
   {
     "id": 549,
@@ -13378,7 +13476,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "fba3d122edc3f175d607489cd068c2d6ea803923fb63569c64fd5d371483e02f",
+    "textChars": 14507,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "fba3d122edc3f175d607489cd068c2d6ea803923fb63569c64fd5d371483e02f",
+    "extractionError": null
   },
   {
     "id": 550,
@@ -13398,7 +13503,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "b4a933eea0c29a1c3e0f5cb6c0478bbc053911fc0f5c88158fc8fd1b0aadd10e",
+    "textChars": 155999,
+    "extractionPages": 7,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "b4a933eea0c29a1c3e0f5cb6c0478bbc053911fc0f5c88158fc8fd1b0aadd10e",
+    "extractionError": null
   },
   {
     "id": 551,
@@ -13418,7 +13530,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "ef512270fb5b4141bbd34615d1ce7c7560871f9b25a81ed0444e2f5073db32b7",
+    "textChars": 10126,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "ef512270fb5b4141bbd34615d1ce7c7560871f9b25a81ed0444e2f5073db32b7",
+    "extractionError": null
   },
   {
     "id": 552,
@@ -13438,7 +13557,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "775883456a385e1e8635c384e908e4ec31bcf0a26c7b3c7f16e21d42e335d7b5",
+    "textChars": 7591,
+    "extractionPages": 2,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "775883456a385e1e8635c384e908e4ec31bcf0a26c7b3c7f16e21d42e335d7b5",
+    "extractionError": null
   },
   {
     "id": 553,
@@ -13458,7 +13584,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "44bd83c40d387d97c8e30134cd0a7cec92896881df5b6f5452d3929b59b6e8f3",
+    "textChars": 8688,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "44bd83c40d387d97c8e30134cd0a7cec92896881df5b6f5452d3929b59b6e8f3",
+    "extractionError": null
   },
   {
     "id": 554,
@@ -13478,7 +13611,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "deaadd136ab547b9978494af6added51fe2e55671111e0de7a078cd286bd518b",
+    "textChars": 19486,
+    "extractionPages": 11,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "deaadd136ab547b9978494af6added51fe2e55671111e0de7a078cd286bd518b",
+    "extractionError": null
   },
   {
     "id": 555,
@@ -13498,7 +13638,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "6102f70bd6b13a75d43a428753e977ab0aef9e9a57b8dd4da37ae41dc3eaf35a",
+    "textChars": 20978,
+    "extractionPages": 19,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "6102f70bd6b13a75d43a428753e977ab0aef9e9a57b8dd4da37ae41dc3eaf35a",
+    "extractionError": null
   },
   {
     "id": 556,
@@ -13518,7 +13665,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "7a26707375e7d1021e463830114444f372d7d22994c81ce3d36cb01dab10825d",
+    "textChars": 509606,
+    "extractionPages": 6,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "7a26707375e7d1021e463830114444f372d7d22994c81ce3d36cb01dab10825d",
+    "extractionError": null
   },
   {
     "id": 557,
@@ -13538,7 +13692,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "30fd5188df68040f333924d04f9734b788bbc582aaac44ef984e5c31fa17d785",
+    "textChars": 4961,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "30fd5188df68040f333924d04f9734b788bbc582aaac44ef984e5c31fa17d785",
+    "extractionError": null
   },
   {
     "id": 558,
@@ -13558,7 +13719,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "be6de5db6f32b63619af9c5c1e444d04cc6787c004bb061131cbeb8076521d68",
+    "textChars": 6803,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "be6de5db6f32b63619af9c5c1e444d04cc6787c004bb061131cbeb8076521d68",
+    "extractionError": null
   },
   {
     "id": 559,
@@ -13578,7 +13746,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "ebc59234455584cc39dc5ea8d7eff300c1d754afc259466e6b88bdeed32382d6",
+    "textChars": 6667,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "ebc59234455584cc39dc5ea8d7eff300c1d754afc259466e6b88bdeed32382d6",
+    "extractionError": null
   },
   {
     "id": 560,
@@ -13598,7 +13773,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "dd4ce28e0489c989660daca87c859ad35376c682ca6efd6d7f71381e918b7846",
+    "textChars": 15276,
+    "extractionPages": 9,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "dd4ce28e0489c989660daca87c859ad35376c682ca6efd6d7f71381e918b7846",
+    "extractionError": null
   },
   {
     "id": 561,
@@ -13618,7 +13800,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "9f9638c1666cf27d059ff25912502da9cfc570512ba16112f80a0eb61a4137db",
+    "textChars": 6486,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "9f9638c1666cf27d059ff25912502da9cfc570512ba16112f80a0eb61a4137db",
+    "extractionError": null
   },
   {
     "id": 562,
@@ -13638,7 +13827,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "8b062703c65ac4f4707cea2a050e91dd72ff5e4123dcc94cf04b92f417e2bb57",
+    "textChars": 3144,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "8b062703c65ac4f4707cea2a050e91dd72ff5e4123dcc94cf04b92f417e2bb57",
+    "extractionError": null
   },
   {
     "id": 563,
@@ -13658,7 +13854,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "61a1b0df6a23f419231043265b7a2c91fe25e9e6c9a6bd68a848784dfc8a15f6",
+    "textChars": 5677,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "61a1b0df6a23f419231043265b7a2c91fe25e9e6c9a6bd68a848784dfc8a15f6",
+    "extractionError": null
   },
   {
     "id": 564,
@@ -13678,7 +13881,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "f06d7e88e5dcb83f8e9b2c7a333209b09a3d24b892f0b273d2e0195b3bca0135",
+    "textChars": 4305,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "f06d7e88e5dcb83f8e9b2c7a333209b09a3d24b892f0b273d2e0195b3bca0135",
+    "extractionError": null
   },
   {
     "id": 565,
@@ -13698,7 +13908,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "ce9c0d59d004abc754b8b29ef82a6528e40d0d964f55c3c815da47bf3ac186d5",
+    "textChars": 3269,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "ce9c0d59d004abc754b8b29ef82a6528e40d0d964f55c3c815da47bf3ac186d5",
+    "extractionError": null
   },
   {
     "id": 566,
@@ -13718,7 +13935,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "7c9e21468deac99eb40ed13d64615c4a3977cc56e4653b89ba13750ac32131f1",
+    "textChars": 3151,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "7c9e21468deac99eb40ed13d64615c4a3977cc56e4653b89ba13750ac32131f1",
+    "extractionError": null
   },
   {
     "id": 567,
@@ -13738,7 +13962,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "ad325f2d883eb02b60b85ecd32ff9ee94bc4fd0bc4dac569ba61d7952323c6d0",
+    "textChars": 4695,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "ad325f2d883eb02b60b85ecd32ff9ee94bc4fd0bc4dac569ba61d7952323c6d0",
+    "extractionError": null
   },
   {
     "id": 568,
@@ -13758,7 +13989,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "646a8dfe1f0ef28a488243c2f098c18648b2583e699c6b7386fd1a3e8358a1a9",
+    "textChars": 4816,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "646a8dfe1f0ef28a488243c2f098c18648b2583e699c6b7386fd1a3e8358a1a9",
+    "extractionError": null
   },
   {
     "id": 569,
@@ -13778,7 +14016,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "4a362e425aa0af4924087569da777cfb7989435ff1b45f001554a11f87a3d45d",
+    "textChars": 6681,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "4a362e425aa0af4924087569da777cfb7989435ff1b45f001554a11f87a3d45d",
+    "extractionError": null
   },
   {
     "id": 570,
@@ -13798,7 +14043,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "cb235060b437ac82b6f0c16da1b99c8ce1b572aabcc0cd298087922df5f74a0c",
+    "textChars": 5992,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "cb235060b437ac82b6f0c16da1b99c8ce1b572aabcc0cd298087922df5f74a0c",
+    "extractionError": null
   },
   {
     "id": 571,
@@ -13818,7 +14070,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "7aa1679737651ec3fdcdf8b7883c3e8ea73ee100214318ad6812b6c0a3b621fc",
+    "textChars": 4317,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "7aa1679737651ec3fdcdf8b7883c3e8ea73ee100214318ad6812b6c0a3b621fc",
+    "extractionError": null
   },
   {
     "id": 572,
@@ -13838,7 +14097,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "f7dc80a623b92d1e593def383a1aeb7f0e7e8647610c18b66c77350d9d65c663",
+    "textChars": 7932,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "f7dc80a623b92d1e593def383a1aeb7f0e7e8647610c18b66c77350d9d65c663",
+    "extractionError": null
   },
   {
     "id": 573,
@@ -13858,7 +14124,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "2aa001266e45f4f22686d6ad137fc655898bc3ac94524ee899ef9dbee0b49358",
+    "textChars": 2321,
+    "extractionPages": 2,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "2aa001266e45f4f22686d6ad137fc655898bc3ac94524ee899ef9dbee0b49358",
+    "extractionError": null
   },
   {
     "id": 574,
@@ -13878,7 +14151,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "4d62e3a39324aac8e72f0727d32e03d068d9b4e9be3e24961a200635ce3478bf",
+    "textChars": 4652,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "4d62e3a39324aac8e72f0727d32e03d068d9b4e9be3e24961a200635ce3478bf",
+    "extractionError": null
   },
   {
     "id": 575,
@@ -13898,7 +14178,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "cf1c9295e9649c9ac7175fbcbbc0046ad5cb987019a60cc6895e63d826e1a78e",
+    "textChars": 237995,
+    "extractionPages": 8,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "cf1c9295e9649c9ac7175fbcbbc0046ad5cb987019a60cc6895e63d826e1a78e",
+    "extractionError": null
   },
   {
     "id": 576,
@@ -13918,7 +14205,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "093ba11b5ee9beb5427afc025308bed80fef87b94ee95fe36c36e9073df0ab5d",
+    "textChars": 2678,
+    "extractionPages": 2,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "093ba11b5ee9beb5427afc025308bed80fef87b94ee95fe36c36e9073df0ab5d",
+    "extractionError": null
   },
   {
     "id": 577,
@@ -13938,7 +14232,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "7dd0383cbad8373ee454e0a8142138439b7c337db71aab7494d60804ffb405d6",
+    "textChars": 11607,
+    "extractionPages": 2,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "7dd0383cbad8373ee454e0a8142138439b7c337db71aab7494d60804ffb405d6",
+    "extractionError": null
   },
   {
     "id": 578,
@@ -13958,7 +14259,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "dcf360c838ba12bb18e064e1eb064aeaa572e6c45dea9dd484970cbc1e07cf87",
+    "textChars": 6231,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "dcf360c838ba12bb18e064e1eb064aeaa572e6c45dea9dd484970cbc1e07cf87",
+    "extractionError": null
   },
   {
     "id": 579,
@@ -13978,7 +14286,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "a7d8a5e4264e71dd97f39d5ed3e77ab6f70dec3e45545a5f4f3b948a60a756eb",
+    "textChars": 3538,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "a7d8a5e4264e71dd97f39d5ed3e77ab6f70dec3e45545a5f4f3b948a60a756eb",
+    "extractionError": null
   },
   {
     "id": 580,
@@ -13998,7 +14313,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "893088398eb09c0cfcfc923ca2f65f5862ac5c67f3903be84ebdad63a7b7bce2",
+    "textChars": 3652,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "893088398eb09c0cfcfc923ca2f65f5862ac5c67f3903be84ebdad63a7b7bce2",
+    "extractionError": null
   },
   {
     "id": 581,
@@ -14018,7 +14340,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "631ddcfaf6c4933df5e8ecd8186b668d8c581ad38422f164927bd8cd4f8aa1f8",
+    "textChars": 20241,
+    "extractionPages": 8,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "631ddcfaf6c4933df5e8ecd8186b668d8c581ad38422f164927bd8cd4f8aa1f8",
+    "extractionError": null
   },
   {
     "id": 582,
@@ -14038,7 +14367,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "6e23a6708ccd51886659401014d2dd1595f065e3957c1d68f7d9339cf9bcfe5a",
+    "textChars": 6029,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "6e23a6708ccd51886659401014d2dd1595f065e3957c1d68f7d9339cf9bcfe5a",
+    "extractionError": null
   },
   {
     "id": 583,
@@ -14058,7 +14394,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "57bf9bf27581e0df8f21a438da3cb2e2b9639497c2f227a33ee3b896641fc603",
+    "textChars": 4119,
+    "extractionPages": 6,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "57bf9bf27581e0df8f21a438da3cb2e2b9639497c2f227a33ee3b896641fc603",
+    "extractionError": null
   },
   {
     "id": 584,
@@ -14078,7 +14421,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "8a36a0e644e7651c2f759d791050f5a22c7b3912d3714388989ac8bbb9604e79",
+    "textChars": 7521,
+    "extractionPages": 2,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "8a36a0e644e7651c2f759d791050f5a22c7b3912d3714388989ac8bbb9604e79",
+    "extractionError": null
   },
   {
     "id": 585,
@@ -14098,7 +14448,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "a0b5377c1f0832709c28d96a1b5e509d2dab71abdf0612b11fd951145a5d20de",
+    "textChars": 7276,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "a0b5377c1f0832709c28d96a1b5e509d2dab71abdf0612b11fd951145a5d20de",
+    "extractionError": null
   },
   {
     "id": 586,
@@ -14118,7 +14475,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "536a5ecadf244767f3943be53ae1fa09fe2ce65aaf83c737cff270562aee56ea",
+    "textChars": 17608,
+    "extractionPages": 10,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "536a5ecadf244767f3943be53ae1fa09fe2ce65aaf83c737cff270562aee56ea",
+    "extractionError": null
   },
   {
     "id": 587,
@@ -14138,7 +14502,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "e1a178f07e1eb82333fee5bcbcf41fc93f79d2fd38ba0d480ff01fd18bbddd28",
+    "textChars": 566271,
+    "extractionPages": 228,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "e1a178f07e1eb82333fee5bcbcf41fc93f79d2fd38ba0d480ff01fd18bbddd28",
+    "extractionError": null
   },
   {
     "id": 588,
@@ -14158,7 +14529,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "9bcc0e7ce16424969228bd5b03ef545829e03bcc5406d028418bdfc675bc55dc",
+    "textChars": 365473,
+    "extractionPages": 182,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "9bcc0e7ce16424969228bd5b03ef545829e03bcc5406d028418bdfc675bc55dc",
+    "extractionError": null
   },
   {
     "id": 589,
@@ -14178,7 +14556,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "7ca0c7a9d675597ff66d228df7318c7de5106d612122f668491691e7abbb2db7",
+    "textChars": 75370,
+    "extractionPages": 29,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "7ca0c7a9d675597ff66d228df7318c7de5106d612122f668491691e7abbb2db7",
+    "extractionError": null
   },
   {
     "id": 590,
@@ -14198,7 +14583,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "b84d5ba1a5c2d0b4d052387b193d47088eaf3d1c7be87e33b382c34fe1e86f01",
+    "textChars": 14727,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "b84d5ba1a5c2d0b4d052387b193d47088eaf3d1c7be87e33b382c34fe1e86f01",
+    "extractionError": null
   },
   {
     "id": 591,
@@ -14218,7 +14610,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "68862d656d7fab849e34e64a38588b06231829bfa1f40d4220e5afe326db1dec",
+    "textChars": 12349,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "68862d656d7fab849e34e64a38588b06231829bfa1f40d4220e5afe326db1dec",
+    "extractionError": null
   },
   {
     "id": 592,
@@ -14238,7 +14637,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "98e041ef2859863db2ef83b8eb21d562604177a81e0162e8e4feabbf060fb35d",
+    "textChars": 13005,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "98e041ef2859863db2ef83b8eb21d562604177a81e0162e8e4feabbf060fb35d",
+    "extractionError": null
   },
   {
     "id": 593,
@@ -14258,7 +14664,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "0219dad0c0d3e75bd31e638d9e5d0d670040b96cf72236ff24c925105e9e311e",
+    "textChars": 10945,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "0219dad0c0d3e75bd31e638d9e5d0d670040b96cf72236ff24c925105e9e311e",
+    "extractionError": null
   },
   {
     "id": 594,
@@ -14278,7 +14691,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "903abb5ac33b943d514a2f92ef625c87e7907136e4109c06d4d97284ee0805e1",
+    "textChars": 13066,
+    "extractionPages": 5,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "903abb5ac33b943d514a2f92ef625c87e7907136e4109c06d4d97284ee0805e1",
+    "extractionError": null
   },
   {
     "id": 595,
@@ -14298,7 +14718,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "a23d5887aefe89e9e29b1e220234828dffc83eb2cf4ca6eae188d860fa0367c0",
+    "textChars": 12274,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "a23d5887aefe89e9e29b1e220234828dffc83eb2cf4ca6eae188d860fa0367c0",
+    "extractionError": null
   },
   {
     "id": 596,
@@ -14318,7 +14745,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "df279eb59d1a57e62dd8817b748371768b50f3290a34bd245b6e3149da4baa7f",
+    "textChars": 8020,
+    "extractionPages": 3,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "df279eb59d1a57e62dd8817b748371768b50f3290a34bd245b6e3149da4baa7f",
+    "extractionError": null
   },
   {
     "id": 597,
@@ -14338,7 +14772,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "168f927d0a316059e5548adb5903e2f3304657868c59a9e9fc7d6d1d6983bd15",
+    "textChars": 9714,
+    "extractionPages": 4,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "168f927d0a316059e5548adb5903e2f3304657868c59a9e9fc7d6d1d6983bd15",
+    "extractionError": null
   },
   {
     "id": 598,
@@ -14358,7 +14799,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "9503509c9a195915f58d6510c0d58f568eb871a00482be688db7ed92fe4f6ade",
+    "textChars": 1255845,
+    "extractionPages": 407,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "9503509c9a195915f58d6510c0d58f568eb871a00482be688db7ed92fe4f6ade",
+    "extractionError": null
   },
   {
     "id": 599,
@@ -14378,7 +14826,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "83be26d5e24c8b0e4d6015754c1bfcdfef404efa382fc1839996be9879ea7da7",
+    "textChars": 1532,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "83be26d5e24c8b0e4d6015754c1bfcdfef404efa382fc1839996be9879ea7da7",
+    "extractionError": null
   },
   {
     "id": 600,
@@ -14398,7 +14853,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "877bcdb6f06da55a30f44ab302b1717daab9ae6cbcc9cee053a5b5e048467e06",
+    "textChars": 1511,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "877bcdb6f06da55a30f44ab302b1717daab9ae6cbcc9cee053a5b5e048467e06",
+    "extractionError": null
   },
   {
     "id": 601,
@@ -14418,7 +14880,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "d89f479465e82fa928366159fca7abfdc70f6d5c2b36b5bb061135a76a71fe89",
+    "textChars": 1162,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "d89f479465e82fa928366159fca7abfdc70f6d5c2b36b5bb061135a76a71fe89",
+    "extractionError": null
   },
   {
     "id": 602,
@@ -14438,7 +14907,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "f9e2e45ed144741fffd082f6a56183824cc6e97fd117a0a8b4c9797b96e8bddd",
+    "textChars": 1096,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "f9e2e45ed144741fffd082f6a56183824cc6e97fd117a0a8b4c9797b96e8bddd",
+    "extractionError": null
   },
   {
     "id": 603,
@@ -14458,7 +14934,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "bad1c2ea8514352d74468a4ca6fdaf8db2db15d64d30c46856720d0a1be3abc0",
+    "textChars": 858,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "bad1c2ea8514352d74468a4ca6fdaf8db2db15d64d30c46856720d0a1be3abc0",
+    "extractionError": null
   },
   {
     "id": 604,
@@ -14478,7 +14961,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "adc524f76d0752104b7de33f00818bbc4d5859866751d1e356e15ac0910eda0c",
+    "textChars": 1250,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "adc524f76d0752104b7de33f00818bbc4d5859866751d1e356e15ac0910eda0c",
+    "extractionError": null
   },
   {
     "id": 605,
@@ -14498,7 +14988,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "b0c89c841cc35b2882660c6be912b5d4284042c83a3537596273ae33fa2dd430",
+    "textChars": 1089,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "b0c89c841cc35b2882660c6be912b5d4284042c83a3537596273ae33fa2dd430",
+    "extractionError": null
   },
   {
     "id": 606,
@@ -14518,7 +15015,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "c806cf137625c535a0f8afe6e9c013594abe1fcb37e7b11ac490e012533e50c2",
+    "textChars": 846,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "c806cf137625c535a0f8afe6e9c013594abe1fcb37e7b11ac490e012533e50c2",
+    "extractionError": null
   },
   {
     "id": 607,
@@ -14538,7 +15042,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "f4e32ad8b05c42585cd8c281e00eb5823e007c4139a62dc3ad0e595477fa5c5e",
+    "textChars": 950,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "f4e32ad8b05c42585cd8c281e00eb5823e007c4139a62dc3ad0e595477fa5c5e",
+    "extractionError": null
   },
   {
     "id": 608,
@@ -14558,7 +15069,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "1ae5f177db6ecca39f3960b7f6f65cc2e97bbbba0a7bca2a0091a6902908c515",
+    "textChars": 877,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "1ae5f177db6ecca39f3960b7f6f65cc2e97bbbba0a7bca2a0091a6902908c515",
+    "extractionError": null
   },
   {
     "id": 609,
@@ -14578,7 +15096,14 @@
     "redaction": "TRUE",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "1c47e3578396b739c99755972c81de70f06d3166bd3e937b70a09a383ffb06b3",
+    "textChars": 928,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "1c47e3578396b739c99755972c81de70f06d3166bd3e937b70a09a383ffb06b3",
+    "extractionError": null
   },
   {
     "id": 610,
@@ -14598,7 +15123,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "60e640a9d1bf40d8b9f4eaccbb22a1b3a8b16bda278f52b7bc4047b612931faa",
+    "textChars": 1075,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "60e640a9d1bf40d8b9f4eaccbb22a1b3a8b16bda278f52b7bc4047b612931faa",
+    "extractionError": null
   },
   {
     "id": 611,
@@ -14618,7 +15150,14 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "753962c11478655fa71591a656d9f7e1c7f33fe799a0401dedad879a03ce3499",
+    "textChars": 1791,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "753962c11478655fa71591a656d9f7e1c7f33fe799a0401dedad879a03ce3499",
+    "extractionError": null
   },
   {
     "id": 612,
@@ -14638,6 +15177,13 @@
     "redaction": "",
     "firstSeenAt": "2026-12-12",
     "lastSeenAt": "2026-12-12",
-    "removedFromSource": false
+    "removedFromSource": false,
+    "contentHash": "9247249ff6bc55c63df41484f72c4475939c9ce179918b9f665cea827a60cd23",
+    "textChars": 2240,
+    "extractionPages": 1,
+    "textExtractedAt": "2026-12-12",
+    "extractionModel": "pdftotext",
+    "extractedFromHash": "9247249ff6bc55c63df41484f72c4475939c9ce179918b9f665cea827a60cd23",
+    "extractionError": null
   }
 ]
