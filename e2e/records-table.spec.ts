@@ -41,17 +41,25 @@ test.describe("UAP records table", () => {
   });
 
   test("searches text buried deep in one record's OCR body", async ({ page }) => {
-    // "bombardier" appears exactly once across all 224 transcripts, at
-    // character 791,625 of 807,223 in record 251 (page 296 of the CIA's
-    // Project Blue Book Special Report No. 14), and in no record's metadata.
-    // So a hit here can only have come from the full-text index -- it proves
-    // every shard loaded and merged, not just the first one.
+    // "bombardier" appears deep in the body of record 251 (page 296 of the
+    // CIA's Project Blue Book Special Report No. 14, around character 791,625
+    // of 807,223) and in no record's metadata. So a hit on that record can only
+    // have come from the full-text index -- it proves every shard loaded and
+    // merged, not just the first one.
+    //
+    // Don't assert the total row count: the corpus keeps growing and newly
+    // extracted records can legitimately contain the word too (a run on
+    // 2026-12-12 returned 2 rows where this used to expect exactly 1).
     await page.locator('input[placeholder*="Search"]').fill("bombardier");
     const rows = page.locator("table tbody tr");
-    await expect.poll(() => rows.count(), { timeout: 10_000 }).toBe(1);
-    await expect(rows.first()).toContainText("Project Blue Book Special Report No. 14");
+    const blueBook = rows.filter({
+      hasText: "Project Blue Book Special Report No. 14",
+    });
+    await expect(blueBook).toHaveCount(1, { timeout: 10_000 });
+    // Every result must be a real hit, not an unfiltered table.
+    await expect.poll(() => rows.count(), { timeout: 10_000 }).toBeLessThan(10);
     // The snippet renders the surrounding OCR text with the term highlighted.
-    await expect(rows.first().locator("mark", { hasText: "bombardier" })).toHaveCount(1);
+    await expect(blueBook.locator("mark", { hasText: "bombardier" })).toHaveCount(1);
   });
 
   test("search index is sharded and no shard is near the host file limit", async ({
